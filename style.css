@@ -1,0 +1,126 @@
+/* 1. Fondo con un degradado moderno */
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* 2. Tarjeta principal más nítida */
+.container {
+    background-color: white;
+    width: 380px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+h1 {
+    display: flex;         /* Lo convertimos en flex */
+    flex-direction: column;/* Apilamos el texto y la barrita */
+    align-items: center;   /* Centra todo horizontalmente */
+    justify-content: center; /* Centra todo verticalmente */
+    text-align: center;
+    width: 100%;
+    margin-bottom: 25px;
+    color: #2d3436;
+    font-weight: 800;
+    background-color: white;
+    border-radius: 12px;
+}
+
+/* La barrita decorativa debajo del título */
+h1::after {
+    content: '';
+    width: 60px;
+    height: 4px;
+    margin-top: 8px;
+    border-radius: 2px;
+}
+
+/* 3. Input y Botón Agregar con más vida */
+.input-group {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.3);
+    outline: none;
+}
+
+button#btnAgregar {
+    background: #6c5ce7;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s, background 0.3s;
+}
+
+button#btnAgregar:hover {
+    background: #a29bfe;
+    transform: scale(1.05);
+}
+
+/* 4. Lista de Hábitos - ¡Aquí quitamos lo opaco! */
+li {
+    background: #f8f9fa;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.3s;
+    border-left: 5px solid #6c5ce7; /* Una barrita de color al lado */
+}
+
+/* Cuando está completado: colores vivos en lugar de gris */
+.completado {
+    background-color: #e3fcef !important; /* Un verde pastel brillante */
+    border-left-color: #00b894 !important; /* Cambia la barra a verde */
+    opacity: 1 !important; /* ¡FUERA OPACIDAD! */
+}
+
+.completado span {
+    text-decoration: line-through;
+    color: #00b894; /* Texto verde oscuro en vez de gris */
+    font-weight: bold;
+}
+
+/* 5. Botones de acción */
+li button {
+    border: none;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 5px;
+    font-size: 16px;
+}
+
+/* Botón de Check ✅ */
+li button:nth-child(2) {
+    background-color: #00b894;
+    color: white;
+}
+
+/*
